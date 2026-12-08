@@ -1,0 +1,13 @@
+cohort,score,target_sensitivity,median_sensitivity,median_specificity,spec_p2.5,spec_p97.5,share_splits_meeting_WHO_TPP
+NLM all,max18,0.99,0.9855,0.0772,0.0105,0.2175,0.0
+NLM all,max18,0.95,0.9455,0.3474,0.1053,0.6475,0.0
+NLM all,max18,0.9,0.8945,0.7088,0.4421,0.8596,0.002
+NLM all,max9,0.99,0.9855,0.0737,0.0105,0.2211,0.0
+NLM all,max9,0.95,0.9455,0.3193,0.1245,0.5825,0.0
+NLM all,max9,0.9,0.8982,0.6667,0.4316,0.8632,0.0
+NLM all,mean9,0.99,0.9855,0.1298,0.0543,0.386,0.0
+NLM all,mean9,0.95,0.9491,0.5667,0.1895,0.7913,0.032
+NLM all,mean9,0.9,0.8982,0.8281,0.6351,0.9333,0.34
+NLM untinted TB,mean9,0.99,0.9747,0.0772,0.014,0.2949,0.0
+NLM untinted TB,mean9,0.95,0.9367,0.1509,0.0737,0.6214,0.0
+NLM untinted TB,mean9,0.9,0.8987,0.3193,0.1298,0.7601,0.0

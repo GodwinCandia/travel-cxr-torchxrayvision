@@ -1,0 +1,33 @@
+{
+ "written_at_utc": "2026-12-03T21:25:45.149090Z",
+ "written_before": "any Uganda scores were inspected (scoring run still in progress)",
+ "dataset": "dmusingu/tb-chest-x-ray-dataset (Musinguzi et al. 2025), 1,817 images: Positive 963, Negative 783, Others 71",
+ "thresholds": {
+  "max18": {
+   "0.99": 0.5101333260536194,
+   "0.95": 0.5333326458930969,
+   "0.9": 0.5550990104675293
+  },
+  "max9": {
+   "0.99": 0.505079448223114,
+   "0.95": 0.5269659757614136,
+   "0.9": 0.5522533655166626
+  },
+  "mean9": {
+   "0.99": 0.22862887382507324,
+   "0.95": 0.3252144455909729,
+   "0.9": 0.3788280189037323
+  }
+ },
+ "thresholds_from": "Pakistan dataset, all 2,982 de-duplicated images",
+ "primary": "TB-subset mean (mean9), Positive vs Negative after removing exact duplicates: AUC (bootstrap 95% CI) and sensitivity/specificity (Clopper-Pearson) at the locked Pakistan thresholds",
+ "secondary": [
+  "max18 and max9 same",
+  "local recalibration within Uganda (500 stratified 30/70 splits): specificity at 99/95/90% sensitivity, share meeting WHO TPP",
+  "Others (non-TB infection): share flagged at locked thresholds; sensitivity analysis counting Others as negative",
+  "image-property shortcut: cross-validated AUC of image properties alone; if > 0.7, propensity-matched analysis",
+  "CAM upper/lower share for Positive vs Negative",
+  "exact and near duplicates (average hash), within Uganda and against datasets 1-2",
+  "travel projection per 100,000 using Uganda-recalibrated specificity"
+ ]
+}

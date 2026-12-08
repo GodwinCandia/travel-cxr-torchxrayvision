@@ -1,0 +1,19 @@
+image_group,score,target_sensitivity,median_sensitivity,median_specificity,spec_p2.5,spec_p97.5,share_splits_meeting_WHO_TPP
+All,max18,0.99,0.988,0.0788,0.0488,0.137,0.0
+All,max18,0.95,0.9469,0.2026,0.152,0.2589,0.0
+All,max18,0.9,0.8999,0.2927,0.2448,0.365,0.0
+All,max9,0.99,0.988,0.0263,0.0113,0.0488,0.0
+All,max9,0.95,0.9477,0.1191,0.0582,0.1914,0.0
+All,max9,0.9,0.8984,0.2402,0.1754,0.3114,0.0
+All,mean9,0.99,0.988,0.0244,0.0065,0.0544,0.0
+All,mean9,0.95,0.9492,0.0844,0.0563,0.1501,0.0
+All,mean9,0.9,0.8999,0.1876,0.137,0.2524,0.0
+Full-resolution digital,max18,0.99,0.9574,0.5441,0.4632,0.7539,0.0
+Full-resolution digital,max18,0.95,0.9149,0.6324,0.5,0.7794,0.002
+Full-resolution digital,max18,0.9,0.8723,0.7132,0.5515,0.8162,0.008
+Full-resolution digital,max9,0.99,0.9574,0.5956,0.4153,0.7868,0.0
+Full-resolution digital,max9,0.95,0.9149,0.6544,0.4888,0.8235,0.008
+Full-resolution digital,max9,0.9,0.8723,0.75,0.5991,0.8529,0.022
+Full-resolution digital,mean9,0.99,0.9681,0.4559,0.2206,0.7868,0.042
+Full-resolution digital,mean9,0.95,0.9362,0.6912,0.3088,0.8235,0.098
+Full-resolution digital,mean9,0.9,0.8723,0.7426,0.6432,0.8529,0.18

@@ -1,0 +1,13 @@
+Comparison (TB/normal films),Score,AUC (95% CI),99% threshold,95% threshold,90% threshold
+NLM TB vs NLM normal (392/406),Any abnormality (max of 18),0.904 (0.878–0.925),94.4,88.5,81.9
+,TB subset (max of 9),0.905 (0.882–0.927),94.9,89.8,82.1
+,TB subset (mean of 9),0.930 (0.910–0.948),94.1,88.0,84.4
+Untinted NLM TB vs NLM normal (112/406),Any abnormality (max of 18),0.799 (0.737–0.854),84.8,74.1,64.3
+,TB subset (max of 9),0.809 (0.751–0.868),86.6,78.6,66.1
+,TB subset (mean of 9),0.838 (0.785–0.890),83.9,73.2,67.9
+Belarus TB vs NLM normal (305/406),Any abnormality (max of 18),0.761 (0.720–0.803),78.7,72.8,64.6
+,TB subset (max of 9),0.764 (0.721–0.804),81.0,73.1,65.9
+,TB subset (mean of 9),0.793 (0.754–0.832),79.0,69.2,64.3
+"Specificity, NLM normal films (406)",Any abnormality (max of 18),,36.9,75.6,89.7
+,TB subset (max of 9),,28.3,67.5,91.4
+,TB subset (mean of 9),,59.1,87.4,93.8

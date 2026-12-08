@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Can a free, open-source chest X-ray model triage travel X-rays for tuberculosis? Code and analysis records"
+authors:
+  - family-names: Candia
+    given-names: Godwin Ivan
+    affiliation: "Department of Radiology and Radiotherapy, Makerere University College of Health Sciences, Kampala, Uganda"
+license: MIT
+repository-code: "https://github.com/GodwinCandia/travel-cxr-torchxrayvision"
+date-released: 2026-12-08
+version: 1.0.0

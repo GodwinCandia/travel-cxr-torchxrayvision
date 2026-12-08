@@ -1,0 +1,31 @@
+{
+ "locked_at": "2026-12-02T07:34:13.580872",
+ "thresholds_from": "Pakistan dataset, all 2,982 de-duplicated images",
+ "thresholds": {
+  "max18": {
+   "0.99": 0.5101333260536194,
+   "0.95": 0.5333326458930969,
+   "0.9": 0.5550990104675293
+  },
+  "max9": {
+   "0.99": 0.505079448223114,
+   "0.95": 0.5269659757614136,
+   "0.9": 0.5522533655166626
+  },
+  "mean9": {
+   "0.99": 0.22862887382507324,
+   "0.95": 0.3252144455909729,
+   "0.9": 0.3788280189037323
+  }
+ },
+ "primary": "TB-subset mean on NLM (Montgomery+Shenzhen) TB vs NLM normal: AUC and sensitivity/specificity at locked thresholds",
+ "secondary": [
+  "max18 and max9 same",
+  "local recalibration within NLM (500 splits)",
+  "Belarus TB vs NLM normal",
+  "RSNA normals (in training data) specificity vs NLM normals",
+  "CAM upper/lower on NLM",
+  "image-property AUC within NLM",
+  "duplicates within and across datasets"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "data_root": "data",
+  "datasets": {
+    "pakistan": "Dataset of Tuberculosis Chest X-rays Images",
+    "kaggle": "TB_Chest_Radiography_Database",
+    "uganda": "Uganda dataset"
+  },
+  "weights": "work/densenet121-res224-all.safetensors",
+  "work_dir": "work",
+  "private_dir": "private_for_coauthors"
+}

@@ -1,0 +1,10 @@
+# never commit images, weights, intermediate files or private material
+data/
+work/
+private_for_coauthors/
+config.json
+*.safetensors
+*.zip
+*.parquet
+.DS_Store
+__pycache__/
