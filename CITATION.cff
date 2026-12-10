@@ -6,6 +6,7 @@ authors:
     given-names: Godwin Ivan
     affiliation: "Department of Radiology and Radiotherapy, Makerere University College of Health Sciences, Kampala, Uganda"
 license: MIT
+doi: "10.5281/zenodo.25062767"
 repository-code: "https://github.com/GodwinCandia/travel-cxr-torchxrayvision"
 date-released: 2026-12-08
 version: 1.0.0

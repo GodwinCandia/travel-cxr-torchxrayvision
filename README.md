@@ -1,5 +1,7 @@
 # Can a free, open-source chest X-ray model triage travel X-rays for tuberculosis?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25062767.svg)](https://doi.org/10.5281/zenodo.25062767)
+
 Code, analysis records and results for the study *External validation of TorchXRayVision on 6,467 radiographs from three datasets, including one from Uganda* (Candia GI, manuscript in preparation).
 
 TorchXRayVision (`densenet121-res224-all`) has no tuberculosis (TB) output. We built TB scores from its 18 outputs, set rule-out thresholds on a Pakistani hospital dataset, and tested them without change on a second public database (US National Library of Medicine and Belarus) and on a Ugandan dataset.
@@ -56,4 +58,4 @@ Analysis code was written with the assistance of Claude (Anthropic). All code, o
 
 ## Licence and citation
 
-Code: MIT licence (see `LICENSE`). Tables, figures and records: CC BY 4.0. Please cite the paper when published (see `CITATION.cff`), together with the three datasets and TorchXRayVision (Cohen JP et al., MIDL 2022).
+Code: MIT licence (see `LICENSE`). Tables, figures and records: CC BY 4.0. Please cite this repository as doi:10.5281/zenodo.25062767 and the paper when published (see `CITATION.cff`), together with the three datasets and TorchXRayVision (Cohen JP et al., MIDL 2022).
